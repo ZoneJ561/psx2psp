@@ -1,4 +1,4 @@
-version=0.2.3
-url=https://github.com/ZoneJ561/psx2psp/releases/download/v0.2.3/EBOOT.PBP
-size=1282707
-sha256=7d205e0c3d913a450ee3f89b19ca193b432d7561bc6dfe398813662d6b9b030d
+version=0.2.4
+url=https://github.com/ZoneJ561/psx2psp/releases/download/v0.2.4/EBOOT.PBP
+size=1287531
+sha256=b884df8446c68f3ed5e35ed5a044297c5c6c5224a3bdeca9b9f7ef70d9b14cf2
