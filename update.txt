@@ -1,4 +1,4 @@
 version=0.2.2
 url=https://github.com/ZoneJ561/psx2psp/releases/download/v0.2.2-update-test/EBOOT.PBP
-size=1280891
-sha256=485dc7de2c96919130d8b4d84b440421d1a34a129cc51edecf4fc39e3dabc413
+size=1282275
+sha256=e01be095a552e81bed1a388235fbdda6cf1f3ae04b34f752d00ec2609774b2d9
