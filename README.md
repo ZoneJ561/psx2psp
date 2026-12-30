@@ -58,7 +58,7 @@ A compatible `BASE.PBP` is required to supply PS1 boot resources. The app does n
 - Supply your own game images, artwork, and compatible `BASE.PBP`. No game data is distributed here.
 - A repaired multi-disc EBOOT launched on PSP hardware. Multi-disc output produced entirely by the app still needs hardware testing.
 - The output folder picker has been reported working on PSP hardware. Choose `PSP/GAME/` or a compatible category folder if the converted game should appear in the XMB.
-- The app updater has been reported working on PSP hardware. Online artwork depends on a compatible WiFi connection and a matching game entry.
+- Online artwork depends on a compatible WiFi connection and a matching game entry.
 - PSX2PSP is independent homebrew and is not affiliated with Sony.
 
 ## Project Updates And Support
